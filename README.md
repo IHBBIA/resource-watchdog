@@ -1,6 +1,6 @@
-#  Smart Campus Resource Hub & Three-Node Security Lab
+#  Smart Resource Hub & Three-Node Security Lab
 
-A self-hosted, multi-node virtualized Linux infrastructure hosting a live campus facility availability portal (`Campus Resource Hub`) paired with an independent Python health-monitoring daemon, real-time Telegram incident alerts, and a Purple Team auditing node.
+A self-hosted, multi-node virtualized Linux infrastructure hosting a live facility availability portal (`Resource Hub`) paired with an independent Python health-monitoring daemon, real-time Telegram incident alerts, and a Purple Team auditing node.
 
 ---
 
@@ -51,7 +51,7 @@ flowchart LR
 ##  Visual Proof & Lab Validation
 
 ### 1. Live Web Portal & Firewall Hardening
-![Campus Portal](screenshots/02-campus-portal.png)
+![Resource Portal](screenshots/02-campus-portal.png)
 ![UFW Status](screenshots/03-ufw-status.png)
 
 ### 2. Real-Time Telegram Outage & Recovery Alerts
